@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Users\andyzhang\AtlasDB-main\build\CMakeFiles\0f81c2a1d0baec9bd8dec692275737d4\RUN_TESTS_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{966943DC-C86A-33F9-A65A-48C265F9BF5A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

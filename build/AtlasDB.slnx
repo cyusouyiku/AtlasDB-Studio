@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="67462075-e246-3b3f-a05e-4bd210333243" DefaultStartup="true">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="atlasdb_server.vcxproj"/>
+		<BuildDependency Project="b_plus_tree_test.vcxproj"/>
+		<BuildDependency Project="buffer_pool_test.vcxproj"/>
+		<BuildDependency Project="executor_test.vcxproj"/>
+		<BuildDependency Project="integration_test.vcxproj"/>
+		<BuildDependency Project="lock_manager_test.vcxproj"/>
+		<BuildDependency Project="minidb.vcxproj"/>
+		<BuildDependency Project="sql_parser_test.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="RUN_TESTS.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="4c34c9ea-8129-3af0-aba8-6b27ebc60b5d">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f369c87f-3c09-360e-b275-d864b24049b4"/>
+	<Project Path="atlasdb_server.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="e295616e-6955-3884-ada3-5fdefc6d172e">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="minidb.vcxproj"/>
+	</Project>
+	<Project Path="b_plus_tree_test.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="21023d84-5886-3c92-87af-2094a97f8bb4">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="minidb.vcxproj"/>
+	</Project>
+	<Project Path="buffer_pool_test.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="6fa3a7d4-98c4-39fc-a10e-6b84fbaa26f7">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="minidb.vcxproj"/>
+	</Project>
+	<Project Path="executor_test.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="9cc49757-f092-30da-aab4-c8ff77949aa7">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="minidb.vcxproj"/>
+	</Project>
+	<Project Path="integration_test.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="cf36d1e1-f891-3e40-baa7-f6501e3d369a">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="minidb.vcxproj"/>
+	</Project>
+	<Project Path="lock_manager_test.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="25965959-20e2-3599-9752-b9fd6f137988">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="minidb.vcxproj"/>
+	</Project>
+	<Project Path="minidb.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="e14fb916-d42b-3d5c-8fe0-efa7084cf74f">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="sql_parser_test.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="75d47931-2be4-3ae7-8d20-043215d0ccaf">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="minidb.vcxproj"/>
+	</Project>
+</Solution>
